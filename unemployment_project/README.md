@@ -65,3 +65,10 @@ View my U.S. Unemployment Forecasting Dashboard here:
 
 [Open Unemployment Forecasting Dashboard](https://naniluciana100-cell.github.io/nailuciana100-cell.github.io/unemployment_project/Dashboard/)
 The dashboard includes historical unemployment trends for four age groups, ARIMA model results, and a 12-month unemployment forecast with confidence intervals.
+
+## Final Research Paper
+
+The final research paper provides a detailed discussion of the data, methodology, forecasting results, economic interpretation, and limitations of this study.
+
+[View Final Research Paper (PDF)](Paper/Final_Paper.pdf)
+ Copy text
