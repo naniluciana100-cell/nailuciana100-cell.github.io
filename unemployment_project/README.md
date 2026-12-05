@@ -72,3 +72,45 @@ The final research paper provides a detailed discussion of the data, methodology
 
 [View Final Research Paper (PDF)](Paper/Final_Paper.pdf)
  Copy text
+
+## Reproducing the Analysis
+
+The analysis was developed using Python 3.14.6 and Jupyter Notebook.
+
+### Instructions
+
+1. Clone the repository:
+
+   git clone https://github.com/naniluciana100-cell/nailuciana100-cell.github.io.git
+
+2. Navigate to the project folder:
+
+   cd nailuciana100-cell.github.io/unemployment_project
+
+3. Create a virtual environment:
+
+   python -m venv repro_env
+
+4. Activate the environment:
+
+   Windows: `repro_env\Scripts\activate`
+
+   macOS/Linux: `source repro_env/bin/activate`
+
+5. Install the required Python packages:
+
+   pip install -r requirements.txt
+
+6. Launch Jupyter Notebook:
+
+   python -m notebook
+
+7. Open `Unemployment_analysis_FINAL.ipynb`, restart the kernel, and run all cells.
+
+All required datasets are included in the repository. No additional data downloads or API keys are required.
+
+### Reproducibility Verification
+
+The final notebook was successfully executed in a fresh copy of the repository using a clean Python environment on Windows. The reproduced ARIMA models, MAE, and RMSE values matched the results reported in the final research paper.
+
+Running the notebook may overwrite generated output files. Use a fresh copy of the repository to preserve the original published results.
