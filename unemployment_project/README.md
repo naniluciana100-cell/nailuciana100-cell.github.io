@@ -39,6 +39,8 @@ The analysis uses:
 | 55+ | (1,1,1) | 625.658 |
 
 ## Project Files
+- Unemployment_analysis_FINAL.py: Standalone Python analysis with interactive Positron cells
+- requirements.txt: Required Python package versions
 - `data/Raw/`: Original unemployment datasets
 - `data/clean/`: Cleaned unemployment dataset
 - `code/`: Python analysis notebook
@@ -47,14 +49,63 @@ The analysis uses:
 - `Dashboard/`: Dashboard files
 
 ## How to Run the Analysis
-1. Install Python and JupyterLab with the required libraries: pandas, numpy, matplotlib, scipy, and statsmodels.
-2. Open `Unemployment_analysis_FINAL.ipynb` from the main project folder.
-3. Ensure the four original CSV files are available in `data/`.
-4. Select **Kernel → Restart Kernel and Run All Cells**.
-5. Review the generated tables and graphs in `output/`.
+
+### Environment Setup
+
+The standalone analysis was tested using Python 3.14.6 on Windows.
+
+1. Clone the repository:
+
+       git clone https://github.com/naniluciana100-cell/nailuciana100-cell.github.io.git
+
+2. Navigate to the project folder:
+
+       cd nailuciana100-cell.github.io/unemployment_project
+
+3. Create a virtual environment:
+
+       python -m venv repro_env
+
+4. Activate the environment:
+
+   Windows: `repro_env\Scripts\activate`
+
+   macOS/Linux: source repro_env/bin/activate
+
+5. Install the required packages:
+
+       python -m pip install -r requirements.txt
+
+The four required unemployment datasets are included in data/. No additional data downloads or API keys are required.
+
+### Option 1: Positron (Recommended)
+1. Open Positron and select File > Open Folder.
+2. Open the unemployment_project folder.
+3. Select the Python environment containing the required packages.
+4. Open Unemployment_analysis_FINAL.py.
+5. Click Run Cell to execute individual sections in order, or select Run Python File in Console to execute the entire analysis.
+6. Review the Console, Variables, and Plots panels for results.
+
+### Option 2: Terminal or Anaconda Prompt
+From the main project folder, run:
+
+    python Unemployment_analysis_FINAL.py
+
+Close any external plot windows as needed to allow execution to continue.
+
+### Option 3: Jupyter Notebook
+1. Launch Jupyter Notebook using python -m notebook and open Unemployment_analysis_FINAL.ipynb from the main project folder.
+2. Select the Python environment containing the required packages.
+3. Restart the kernel and run all cells.
+
+Generated tables and graphs are saved in output/.
 
 ## Reproducibility
-The analysis uses relative paths within the project folder. The notebook generates model results, forecast tables, and figures from the unemployment data.
+The standalone Python script uses project-relative file paths and contains 175 interactive code cell markers for Positron. It was successfully executed in Anaconda Prompt and Positron. All four selected ARIMA models and reported forecasting accuracy metrics were reproduced. All four 12-month forecast tables were verified against the original results, including dates and confidence intervals. The maximum observed numerical difference was approximately 0.000095 percentage points. Minor numerical differences may occur across computing environments.
+
+The original notebook was also successfully executed in a fresh repository copy using a clean Python environment on Windows. Its ARIMA models, MAE, and RMSE matched the reported research results.
+
+Running the notebook or standalone Python script may overwrite generated output files. Use a fresh repository copy to preserve the original published results.
 
 ## AI Use Disclosure
 AI assistance was used for coding guidance, fixing errors, and organizing project files. I reviewed the code, analysis, and results to ensure they accurately reflect my project.
@@ -71,46 +122,3 @@ The dashboard includes historical unemployment trends for four age groups, ARIMA
 The final research paper provides a detailed discussion of the data, methodology, forecasting results, economic interpretation, and limitations of this study.
 
 [View Final Research Paper (PDF)](Paper/Final_Paper.pdf)
- Copy text
-
-## Reproducing the Analysis
-
-The analysis was developed using Python 3.14.6 and Jupyter Notebook.
-
-### Instructions
-
-1. Clone the repository:
-
-   git clone https://github.com/naniluciana100-cell/nailuciana100-cell.github.io.git
-
-2. Navigate to the project folder:
-
-   cd nailuciana100-cell.github.io/unemployment_project
-
-3. Create a virtual environment:
-
-   python -m venv repro_env
-
-4. Activate the environment:
-
-   Windows: `repro_env\Scripts\activate`
-
-   macOS/Linux: `source repro_env/bin/activate`
-
-5. Install the required Python packages:
-
-   pip install -r requirements.txt
-
-6. Launch Jupyter Notebook:
-
-   python -m notebook
-
-7. Open `Unemployment_analysis_FINAL.ipynb`, restart the kernel, and run all cells.
-
-All required datasets are included in the repository. No additional data downloads or API keys are required.
-
-### Reproducibility Verification
-
-The final notebook was successfully executed in a fresh copy of the repository using a clean Python environment on Windows. The reproduced ARIMA models, MAE, and RMSE values matched the results reported in the final research paper.
-
-Running the notebook may overwrite generated output files. Use a fresh copy of the repository to preserve the original published results.
